@@ -2,430 +2,212 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Sooraj &amp; Anju — Wedding Invitation</title>
 <meta name="description" content="Sooraj Abraham and Anju Sunny invite you to their engagement and wedding.">
 
-<!-- ===================================================================
-     SHARE PREVIEW  — live at soorajabraham1.github.io/sooraj-anju/
-     If you ever move the site, update the three absolute URLs below.
-     =================================================================== -->
-<meta property="og:type"        content="website">
-<meta property="og:site_name"   content="Sooraj &amp; Anju">
-<meta property="og:title"       content="Sooraj &amp; Anju are getting married">
-<meta property="og:description" content="Engagement 28 December · Wedding 31 December 2026. Timings and directions inside.">
-<meta property="og:url"         content="https://soorajabraham1.github.io/sooraj-anju/">
-<meta property="og:image"       content="https://soorajabraham1.github.io/sooraj-anju/share-card.png">
-<meta property="og:image:width"  content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt"   content="Sooraj Abraham and Anju Sunny — engagement 28 December, wedding 31 December 2026">
-
-<meta name="twitter:card"        content="summary_large_image">
-<meta name="twitter:title"       content="Sooraj &amp; Anju are getting married">
-<meta name="twitter:description" content="Engagement 28 December · Wedding 31 December 2026.">
-<meta name="twitter:image"       content="https://soorajabraham1.github.io/sooraj-anju/share-card.png">
-
-<meta name="theme-color" content="#E8EBDC">
+<!-- link preview (WhatsApp, Facebook, X ...) -->
+<meta property="og:type"             content="website">
+<meta property="og:site_name"        content="Sooraj &amp; Anju">
+<meta property="og:title"            content="Sooraj &amp; Anju are getting married">
+<meta property="og:description"      content="Betrothal 28 December · Wedding 31 December 2026. Timings and directions inside.">
+<meta property="og:url"              content="https://soorajabraham1.github.io/sooraj-anju/">
+<meta property="og:image"            content="https://soorajabraham1.github.io/sooraj-anju/share-card.png">
+<meta property="og:image:secure_url" content="https://soorajabraham1.github.io/sooraj-anju/share-card.png">
+<meta property="og:image:type"       content="image/png">
+<meta property="og:image:width"      content="1200">
+<meta property="og:image:height"     content="630">
+<meta property="og:image:alt"        content="Sooraj Abraham and Anju Sunny — betrothal 28 December, wedding 31 December 2026">
+<meta name="twitter:card"            content="summary_large_image">
+<meta name="twitter:title"           content="Sooraj &amp; Anju are getting married">
+<meta name="twitter:description"     content="Betrothal 28 December · Wedding 31 December 2026.">
+<meta name="twitter:image"           content="https://soorajabraham1.github.io/sooraj-anju/share-card.png">
+<meta name="theme-color" content="#24352B">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,500;1,600&family=Jost:wght@400;500&family=Pinyon+Script&display=swap" rel="stylesheet">
-
-<style>
-:root{
-  --paper:#FCFAF2;
-  --backdrop:#E8EBDC;
-  --ink:#3B4F3D;            /* deep sage green */
-  --ink-soft:#76836D;
-  --rose:#7F8A52;           /* olive-sage accent, readable as text */
-  --rose-line:rgba(150,160,105,.5);
-  --blue:#86A07B;
-  --blue-line:rgba(120,148,110,.75);
-
-  --serif:"Cormorant Garamond",Georgia,serif;
-  --label:"Jost","Helvetica Neue",Arial,sans-serif;
-  --script:"Pinyon Script","Snell Roundhand",cursive;
-}
-
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:12px}
-
-body{
-  background:var(--backdrop);
-  color:var(--ink);
-  font-family:var(--serif);
-  font-weight:500;
-  font-size:18px;
-  line-height:1.4;
-  -webkit-font-smoothing:antialiased;
-  font-variant-numeric:lining-nums;
-}
-
-/* ---------- sheet: warm paper with blush + blue watercolour washes ---------- */
-.sheet{
-  position:relative;
-  max-width:700px;
-  margin:0 auto;
-  padding:clamp(100px,25vw,136px) clamp(32px,8vw,68px);
-  overflow:hidden;
-  isolation:isolate;
-  background:
-    radial-gradient(70% 30% at 0% 0%,    rgba(196,214,184,.60), transparent 72%),
-    radial-gradient(55% 26% at 100% 4%,  rgba(224,230,196,.55), transparent 72%),
-    radial-gradient(60% 30% at 0% 58%,   rgba(210,223,196,.38), transparent 72%),
-    radial-gradient(55% 28% at 100% 62%, rgba(222,230,198,.42), transparent 72%),
-    radial-gradient(70% 30% at 100% 100%,rgba(196,214,184,.60), transparent 72%),
-    radial-gradient(60% 26% at 0% 100%,  rgba(224,230,196,.55), transparent 72%),
-    var(--paper);
-}
-.sheet .grain{
-  position:absolute;inset:0;z-index:0;pointer-events:none;opacity:.5;mix-blend-mode:multiply;
-  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .6  0 0 0 0 .5  0 0 0 0 .5  0 0 0 .07 0'/></filter><rect width='220' height='220' filter='url(%23n)'/></svg>");
-}
-/* soft double border: dusty blue outside, blush inside */
-.sheet::before,.sheet::after{content:"";position:absolute;pointer-events:none;z-index:1}
-.sheet::before{inset:12px;border:1px solid var(--blue-line);border-radius:26px}
-.sheet::after{inset:17px;border:1px solid var(--rose-line);border-radius:22px}
-
-/* ---------- florals in all four corners ---------- */
-.flora{position:absolute;z-index:2;pointer-events:none;aspect-ratio:1/1}
-.flora.big{width:clamp(150px,42vw,290px)}
-.flora.small{width:clamp(96px,26vw,180px)}
-.flora.tl{top:0;left:0}
-.flora.tr{top:0;right:0;transform:scaleX(-1)}
-.flora.br{bottom:0;right:0;transform:rotate(180deg)}
-.flora.bl{bottom:0;left:0;transform:scaleY(-1)}
-.sheet.lite .flora.big{width:clamp(110px,30vw,210px)}
-.sheet.lite .flora.small{width:clamp(80px,21vw,150px)}
-
-.content{position:relative;z-index:3;text-align:center}
-a:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
-
-/* ---------- shared type ---------- */
-.label{
-  font-family:var(--label);font-weight:500;text-transform:uppercase;
-  letter-spacing:.24em;font-size:11px;color:var(--rose);
-}
-.rule{width:40px;height:1px;background:var(--rose-line);margin:clamp(10px,2.6vw,14px) auto}
-
-/* ---------- page one ---------- */
-.verse{
-  max-width:400px;margin:0 auto;
-  font-style:italic;font-weight:400;
-  font-size:clamp(16px,4.2vw,19px);line-height:1.4;color:var(--ink-soft);
-}
-.verse cite{display:block;margin-top:6px;font-style:normal;font-family:var(--label);font-weight:500;
-  text-transform:uppercase;letter-spacing:.24em;font-size:10.5px;color:var(--rose)}
-
-.lead-in{
-  max-width:380px;margin:0 auto;
-  font-style:italic;font-weight:400;
-  font-size:clamp(16px,4.2vw,19px);line-height:1.4;color:var(--ink);
-}
-
-.names{margin-top:clamp(12px,3vw,18px)}
-.name{
-  font-family:var(--serif);font-style:italic;font-weight:500;
-  font-size:clamp(38px,11vw,56px);line-height:1.05;letter-spacing:.005em;color:var(--ink);
-}
-.parentage{
-  margin:6px auto 0;max-width:400px;
-  font-family:var(--label);font-weight:400;
-  font-size:clamp(11.5px,3.1vw,13px);letter-spacing:.06em;line-height:1.55;color:var(--ink-soft);
-}
-.and{
-  font-family:var(--script);font-size:clamp(30px,8vw,38px);line-height:1;color:var(--rose);
-  margin:clamp(6px,1.6vw,10px) 0;
-}
-
-.dates{
-  display:grid;gap:clamp(18px,4.4vw,26px);
-  margin-top:clamp(22px,5.4vw,32px);
-}
-.occasion{position:relative}
-.occasion-title{
-  font-family:var(--script);font-size:clamp(32px,8.6vw,40px);line-height:1.1;color:var(--rose);
-}
-.dayname{margin-top:4px}
-.num{
-  font-family:var(--serif);font-weight:600;
-  font-size:clamp(54px,15vw,76px);line-height:.95;color:var(--ink);margin:2px 0 4px;
-}
-.monthyear{font-family:var(--label);font-weight:500;text-transform:uppercase;letter-spacing:.24em;
-  font-size:clamp(11px,3vw,12.5px);color:var(--ink);padding-left:.24em}
-.time-line{
-  margin-top:6px;font-style:italic;font-weight:500;
-  font-size:clamp(17px,4.4vw,20px);color:var(--rose);
-}
-.place{
-  margin-top:8px;font-family:var(--label);font-weight:500;text-transform:uppercase;
-  letter-spacing:.16em;font-size:clamp(11px,3vw,12.5px);line-height:1.6;color:var(--ink);
-}
-.script-note{margin-top:2px;font-style:italic;font-weight:400;font-size:clamp(15px,3.9vw,17px);color:var(--ink-soft)}
-
-@media (min-width:560px){
-  .dates{grid-template-columns:1fr 1fr;gap:0}
-  .occasion{padding:0 12px}
-  .occasion + .occasion{border-left:1px solid var(--rose-line)}
-}
-
-.jump{
-  display:inline-flex;align-items:center;gap:10px;
-  margin-top:clamp(22px,5.4vw,30px);
-  font-family:var(--label);font-weight:500;text-transform:uppercase;letter-spacing:.22em;font-size:11px;
-  color:var(--ink);text-decoration:none;
-  border:1px solid var(--blue);border-radius:999px;padding:12px 22px 12px 26px;
-  transition:background .2s,color .2s;
-}
-.jump:hover{background:var(--blue);color:#fff}
-.jump svg{width:12px;height:12px;stroke:currentColor;fill:none;stroke-width:1.6}
-
-/* ---------- page two ---------- */
-.sheet.details{padding-top:clamp(92px,22vw,120px);padding-bottom:clamp(92px,22vw,120px)}
-.function + .function{margin-top:clamp(30px,7vw,42px)}
-.function{display:flex;flex-direction:column;align-items:center}
-.function .stop{width:100%}
-.function .addcal{margin-top:auto}
-.function > .stop:last-of-type{margin-bottom:14px}
-@media (min-width:560px){
-  .functions{display:grid;grid-template-columns:1fr 1fr;align-items:stretch}
-  .function{padding:0 12px}
-  .function + .function{margin-top:0;border-left:1px solid var(--rose-line)}
-  .sheet.details{padding-top:140px;padding-bottom:140px}
-}
-.section-title{font-family:var(--script);font-weight:400;font-size:clamp(42px,11.5vw,56px);line-height:1.05;color:var(--rose)}
-.section-date{margin-top:2px}
-.section-date.label{color:var(--ink-soft)}
-
-.stop{padding:clamp(9px,2.4vw,13px) 0}
-.stop + .stop{border-top:1px solid var(--rose-line);max-width:200px}
-.stop .time{font-family:var(--label);font-weight:500;text-transform:uppercase;letter-spacing:.2em;font-size:11.5px;color:var(--rose)}
-.stop .what{font-size:clamp(21px,5.6vw,25px);font-weight:600;line-height:1.2;margin-top:3px;color:var(--ink)}
-.stop .where{font-style:italic;font-weight:400;font-size:clamp(15px,4vw,17px);color:var(--ink-soft);margin-top:2px}
-.maplink{
-  display:inline-block;margin-top:8px;
-  font-family:var(--label);font-weight:500;text-transform:uppercase;letter-spacing:.2em;font-size:10.5px;
-  color:var(--rose);text-decoration:none;border-bottom:1px solid var(--rose-line);padding-bottom:3px;
-}
-.maplink:hover{color:var(--ink)}
-
-.addcal{
-  display:inline-flex;align-items:center;gap:10px;
-  margin-top:clamp(10px,2.6vw,14px);
-  font-family:var(--label);font-weight:500;text-transform:uppercase;letter-spacing:.2em;font-size:10.5px;
-  color:var(--ink);text-decoration:none;
-  border:1px solid var(--blue);border-radius:999px;padding:11px 20px;
-  transition:background .2s,color .2s;
-}
-.addcal:hover{background:var(--blue);color:#fff}
-.addcal svg{width:14px;height:14px;flex:none;stroke:currentColor;fill:none;stroke-width:1.5}
-
-.sign-off{margin-top:clamp(28px,6.6vw,38px)}
-.sign-off .lead{font-style:italic;font-weight:400;font-size:clamp(15px,4vw,17px);color:var(--ink-soft)}
-.sign-off .from{font-family:var(--script);color:var(--rose);font-size:clamp(28px,7.6vw,36px);line-height:1.25;margin-top:2px}
-
-
-/* ---------- illustrated page backgrounds ----------
-   Each page = top of your artwork + a repeating middle band (paper and straight
-   frame lines, so it joins invisibly) + bottom of your artwork. The page is exactly
-   as tall as its text needs and the pictures are never stretched. */
-.pagewrap{container-type:inline-size;max-width:700px;margin:0 auto}
-@media (min-width:760px){.pagewrap + .pagewrap{margin-top:28px}}
-.sheet.hero::before,.sheet.hero::after,.sheet.details::before,.sheet.details::after{display:none}
-.sheet.hero,.sheet.details{
-  --ink:#2B3A5A; --ink-soft:#66708A; --rose:#8B7240;
-  --rose-line:rgba(160,130,70,.45); --blue:#44587E;
-  max-width:none;margin:0;background-color:#FBF8F4;background-repeat:no-repeat;
-  background-position:center top,center bottom;background-size:100% auto,100% auto;
-}
-.bgmid{position:absolute;left:0;right:0;z-index:0;pointer-events:none;background-repeat:no-repeat round;background-position:top center}
-
-/* page one: illustrated background */
-.sheet.hero{
-  background-image:url("page1.jpg");
-  background-repeat:no-repeat;
-  background-position:top;
-  background-size:100% auto;
-  background-color:#FBF8F4;
-  min-height:149.05cqw;
-  padding:15cqw 13cqw 58cqw;    /* <-- Changed 66cqw to 34cqw */
-}
-.hero .verse{max-width:62cqw}
-.hero .lead-in{max-width:min(66cqw,420px)}
-.hero .dates{grid-template-columns:1fr 1fr;gap:0}
-.hero .occasion{padding:0 8px}
-.hero .occasion + .occasion{border-left:1px solid var(--rose-line)}
-.hero .occasion-title{font-size:clamp(28px,8cqw,40px)}
-.hero .num{font-size:clamp(46px,13cqw,72px)}
-.hero .place{font-size:clamp(10px,2.7cqw,12.5px);letter-spacing:.12em}
-.hero .script-note{font-size:clamp(14px,3.6cqw,17px)}
-
-/* page two: venue + timings, leaves at the bottom-left */
-.sheet.details{
-  background-image:url("page2.jpg");
-  background-repeat:no-repeat;
-  background-position:center bottom;
-  background-size:100% auto;
-  background-color:#FBF8F4;
-  min-height:149.05cqw;
-  padding:15cqw 16cqw 50cqw;
-}
-/* ---------- one orchestrated moment on load ---------- */
-@keyframes settle{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-.hero [data-r]{animation:settle .9s cubic-bezier(.22,.68,.28,1) both;animation-delay:calc(var(--d,0) * 130ms + 80ms)}
-@keyframes fade{from{opacity:0}to{opacity:1}}
-
-
-@media (prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  .hero [data-r]{animation:none}
-}
-@media (min-width:760px){
-  body{padding:28px 0}
-  .sheet{box-shadow:0 18px 40px -26px rgba(60,78,55,.4);border-radius:4px}
-  .sheet + .sheet{margin-top:28px}
-}
-/* bottom-left couple illustration on page 1 */
-.couple-art {
-  position: absolute;
-  bottom: 0;
-  left: 4cqw;               /* distance from the left edge; change to 0 if you want it flush */
-  width: clamp(180px, 42cqw, 290px);
-  height: auto;
-  z-index: 2;               /* sits above the background, below the text */
-  pointer-events: none;     /* prevents the image from blocking clicks on buttons/links */
-}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero-portrait-us.jpg" media="(max-aspect-ratio: 4/5)">
+<link rel="preload" as="image" href="img/hero-wide-us.jpg" media="(min-aspect-ratio: 4/5)">
+<link rel="stylesheet" href="style.css?v=e49959a8">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 
 <body>
 
+<!-- ============================ HERO ============================ -->
+<header class="hero">
+  <picture class="hero-photo">
+    <source media="(max-aspect-ratio: 4/5)" srcset="img/hero-portrait-us.jpg">
+    <img src="img/hero-wide-us.jpg" alt="Sooraj and Anju" fetchpriority="high">
+  </picture>
 
-<!-- =====================================================
-     PAGE ONE — who, whose, when
-     ===================================================== -->
-<div class="pagewrap">
-<header class="sheet hero">
-  <div class="bgmid" aria-hidden="true"></div>
-  <img class="couple-art" src="our_gibili.png" alt="">
-
-  <div class="content">
-  <div class="bgmid" aria-hidden="true"></div>
-
-  <div class="content">
-    <p class="verse" data-r style="--d:0">“So they are no longer two, but one. Therefore, what God has joined together, let man not separate.”
-      <cite>Matthew 19:6</cite></p>
-
-    <div class="rule" data-r style="--d:1"></div>
-
-    <p class="lead-in" data-r style="--d:2">Together with our families, we request the pleasure of your company at the betrothal and wedding of</p>
-
-    <div class="names">
-      <h1 class="name" data-r style="--d:3">Sooraj Abraham</h1>
-      <p class="parentage" data-r style="--d:3">S/o Mrs. Shelcy Abraham &amp; Mr. Abraham Thomas<br>Kavanadiyil House, Chemperi, Kannur</p>
-
-      <p class="and" data-r style="--d:4">and</p>
-
-      <h2 class="name" data-r style="--d:4">Dr. Anju Sunny</h2>
-      <p class="parentage" data-r style="--d:5">D/o Mrs. Solly Sunny &amp; Mr. Sunny T. J<br>Thaiparambil, Manippara P.O., Kannur</p>
-    </div>
-
-    <div class="dates" data-r style="--d:6">
-      <!-- Engagement -->
-      <section class="occasion" aria-label="Betrothal">
-        <h3 class="occasion-title">Betrothal</h3>
-        <p class="label dayname">Monday</p>
-        <p class="num">28</p>
-        <p class="monthyear">December 2026</p>
-        <p class="time-line">at 11:30 AM</p>
-        <p class="place">St. Mary’s Church<br>Manippara</p>
-        <p class="script-note">reception at the Church Auditorium</p>
-      </section>
-
-      <!-- Wedding -->
-      <section class="occasion" aria-label="Wedding">
-        <h3 class="occasion-title">Wedding</h3>
-        <p class="label dayname">Thursday</p>
-        <p class="num">31</p>
-        <p class="monthyear">December 2026</p>
-        <p class="time-line">at 5:00 PM</p>
-        <p class="place">Our Lady of Lourdes Basilica<br>Chemperi</p>
-        <p class="script-note">reception to follow</p>
-      </section>
-    </div>
-
-    <a class="jump" href="#details" data-r style="--d:7">Venue &amp; timings
-      <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg></a>
+  <div class="hero-text">
+    <p class="kicker">Together with their families</p>
+    <h1 class="hero-names">
+      <span>Sooraj</span>
+      <span class="amp">&amp;</span>
+      <span>Anju</span>
+    </h1>
+    <p class="hero-tagline">are getting married</p>
+    <span class="hairline" aria-hidden="true"></span>
+    <ul class="hero-dates">
+      <li><span>Betrothal</span>28 December 2026</li>
+      <li><span>Wedding</span>31 December 2026</li>
+    </ul>
   </div>
+
+  <a class="scroll-cue" href="#invitation" aria-label="Scroll to the invitation"><span></span></a>
 </header>
-</div>
 
-<!-- =====================================================
-     PAGE TWO — where and at what time
-     ===================================================== -->
-<div class="pagewrap">
-<main class="sheet details" id="details">
-  <div class="bgmid" aria-hidden="true"></div>
+<main>
 
-  <div class="content">
+<!-- ============================ VERSE ============================ -->
+<section class="verse reveal" aria-label="Verse">
+  <svg class="ornament" viewBox="0 0 120 12" aria-hidden="true"><path d="M0 6h50M70 6h50"/><path d="M60 1l5 5-5 5-5-5z"/></svg>
+  <blockquote>
+    <p>“So they are no longer two, but one. Therefore, what God has joined together, let man not separate.”</p>
+    <cite>Matthew 19:6</cite>
+  </blockquote>
+</section>
 
-    <div class="functions">
-    <!-- ============ ENGAGEMENT ============ -->
-    <section class="function">
-      <h2 class="section-title">Betrothal</h2>
-      <p class="label section-date">Monday, 28 December 2026</p>
-      <div class="rule"></div>
+<!-- ============================ INVITATION ============================ -->
+<section class="invitation" id="invitation">
+  <p class="eyebrow reveal">The Invitation</p>
+  <p class="lead-in reveal">Together with our families, we request the pleasure of your company at the betrothal and wedding of</p>
 
-      <div class="stop">
-        <p class="time">11:30 AM</p>
-        <p class="what">Betrothal ceremony</p>
-        <p class="where">St. Mary’s Church, Manippara</p>
-        <a class="maplink" href="https://maps.app.goo.gl/T35mMdFq8n9m6hzb8" target="_blank" rel="noopener">Open in Maps</a>
-      </div>
-
-      <div class="stop">
-        <p class="time">12:00 PM</p>
-        <p class="what">Reception &amp; lunch</p>
-        <p class="where">Church Auditorium, following the ceremony</p>
-      </div>
-
-      <a class="addcal" href="engagement.ics" download>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18M12 14v4M10 16h4"/></svg>Add to calendar</a>
-    </section>
-
-    <!-- ============ WEDDING ============ -->
-    <section class="function">
-      <h2 class="section-title">Wedding</h2>
-      <p class="label section-date">Thursday, 31 December 2026</p>
-      <div class="rule"></div>
-
-      <div class="stop">
-        <p class="time">5:00 PM</p>
-        <p class="what">Wedding ceremony</p>
-        <p class="where">Our Lady of Lourdes Basilica, Chemperi</p>
-        <a class="maplink" href="https://maps.app.goo.gl/GARKdTe32N6ZDRhA7" target="_blank" rel="noopener">Open in Maps</a>
-      </div>
-
-      <div class="stop">
-        <p class="time">7:00 PM</p>
-        <p class="what">Reception &amp; dinner</p>
-        <p class="where">Same evening, following the ceremony at Chemperi Meadows</p>
-        <a class="maplink" href="https://maps.app.goo.gl/XQ3QrvJeHeg83gq17" target="_blank" rel="noopener">Open in Maps</a>
-      </div>
-
-      <a class="addcal" href="wedding.ics" download>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18M12 14v4M10 16h4"/></svg>Add to calendar</a>
-    </section>
-
+  <div class="couple">
+    <div class="person reveal">
+      <h2 class="person-name">Sooraj Abraham</h2>
+      <p class="person-parents">S/o Mrs. Shelcy Abraham &amp; Mr. Abraham Thomas</p>
+      <p class="person-home">Kavanadiyil House, Chemperi, Kannur</p>
     </div>
-
-    <div class="sign-off">
-      <p class="lead">With best compliments from</p>
-      <p class="from">Anju, Delna &amp; Stephin</p>
+    <p class="couple-and reveal" aria-hidden="true">and</p>
+    <div class="person reveal">
+      <h2 class="person-name">Dr. Anju Sunny</h2>
+      <p class="person-parents">D/o Mrs. Solly Sunny &amp; Mr. Sunny T. J</p>
+      <p class="person-home">Thaiparambil, Manippara P.O., Kannur</p>
     </div>
   </div>
-</main>
-</div>
+</section>
 
+<!-- ============================ COUNTDOWN ============================ -->
+<section class="countdown" aria-label="Counting down to the wedding" data-to="2026-12-31T17:00:00+05:30">
+  <p class="eyebrow">Counting down to the wedding</p>
+  <div class="count-grid">
+    <div><span class="count-num" data-unit="d">&ndash;</span><span class="count-unit">Days</span></div>
+    <div><span class="count-num" data-unit="h">&ndash;</span><span class="count-unit">Hours</span></div>
+    <div><span class="count-num" data-unit="m">&ndash;</span><span class="count-unit">Minutes</span></div>
+    <div><span class="count-num" data-unit="s">&ndash;</span><span class="count-unit">Seconds</span></div>
+  </div>
+  <p class="count-date">Thursday, 31 December 2026 &middot; 5:00 PM</p>
+</section>
+
+<!-- ============================ CELEBRATIONS ============================ -->
+<section class="celebrations" id="celebrations">
+  <img class="leaf leaf-a" src="img/leaf.png" alt="" loading="lazy">
+  <img class="leaf leaf-b" src="img/leaf.png" alt="" loading="lazy">
+
+  <p class="eyebrow reveal">The Celebrations</p>
+
+  <div class="events">
+    <article class="event reveal" aria-labelledby="ev-engagement">
+      <header class="event-head">
+        <h3 class="event-title" id="ev-engagement">Betrothal</h3>
+        <p class="event-date">
+          <span class="event-num">28</span>
+          <span class="event-date-text">
+            <span class="event-day">Monday</span>
+            <span class="event-month">December 2026</span>
+          </span>
+        </p>
+      </header>
+
+      <ol class="timeline">
+        <li class="stop">
+          <p class="stop-time">11:30 AM</p>
+          <div class="stop-body">
+            <p class="stop-what">Betrothal ceremony</p>
+            <p class="stop-where">St. Mary’s Church, Manippara</p>
+            <a class="stop-map" href="https://maps.app.goo.gl/T35mMdFq8n9m6hzb8" target="_blank" rel="noopener">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+              Directions
+            </a>
+          </div>
+        </li>
+        <li class="stop">
+          <p class="stop-time">12:00 PM</p>
+          <div class="stop-body">
+            <p class="stop-what">Reception &amp; lunch</p>
+            <p class="stop-where">Church Auditorium, following the ceremony</p>
+            <a class="stop-map" href="https://maps.app.goo.gl/T35mMdFq8n9m6hzb8" target="_blank" rel="noopener">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+              Directions
+            </a>
+          </div>
+        </li>
+      </ol>
+
+      <a class="btn" href="engagement.ics" download>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18M12 14v4M10 16h4"/></svg>
+        Add to calendar
+      </a>
+    </article>
+    <article class="event reveal" aria-labelledby="ev-wedding">
+      <header class="event-head">
+        <h3 class="event-title" id="ev-wedding">Wedding</h3>
+        <p class="event-date">
+          <span class="event-num">31</span>
+          <span class="event-date-text">
+            <span class="event-day">Thursday</span>
+            <span class="event-month">December 2026</span>
+          </span>
+        </p>
+      </header>
+
+      <ol class="timeline">
+        <li class="stop">
+          <p class="stop-time">5:00 PM</p>
+          <div class="stop-body">
+            <p class="stop-what">Wedding ceremony</p>
+            <p class="stop-where">Our Lady of Lourdes Basilica, Chemperi</p>
+            <a class="stop-map" href="https://maps.app.goo.gl/GARKdTe32N6ZDRhA7" target="_blank" rel="noopener">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+              Directions
+            </a>
+          </div>
+        </li>
+        <li class="stop">
+          <p class="stop-time">7:00 PM</p>
+          <div class="stop-body">
+            <p class="stop-what">Reception &amp; dinner</p>
+            <p class="stop-where">Same evening, following the ceremony at Chemperi Meadows</p>
+            <a class="stop-map" href="https://maps.app.goo.gl/XQ3QrvJeHeg83gq17" target="_blank" rel="noopener">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+              Directions
+            </a>
+          </div>
+        </li>
+      </ol>
+
+      <a class="btn" href="wedding.ics" download>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18M12 14v4M10 16h4"/></svg>
+        Add to calendar
+      </a>
+    </article>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================ FOOTER ============================ -->
+<footer class="footer">
+  <img class="footer-art reveal" src="img/couple.png" alt="Illustration of Sooraj and Anju" loading="lazy" width="409" height="610">
+  <p class="footer-lead reveal">With best compliments from</p>
+  <p class="footer-from reveal">Anju, Delna &amp; Stephin</p>
+  <p class="footer-dates">Betrothal &middot; 28.12.2026<span aria-hidden="true"> &nbsp;|&nbsp; </span>Wedding &middot; 31.12.2026</p>
+</footer>
+
+<script src="script.js?v=4f5c1aa0" defer></script>
 </body>
 </html>

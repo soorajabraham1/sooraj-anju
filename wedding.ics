@@ -1,21 +1,25 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Sooraj and Anju//Wedding Invitation//EN
+PRODID:-//Sooraj & Anju//Invitation//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Kolkata
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0530
+TZOFFSETTO:+0530
+TZNAME:IST
+END:STANDARD
+END:VTIMEZONE
 BEGIN:VEVENT
-UID:wedding-20261231-soorajanju@invitation
-DTSTAMP:20260812T000000Z
-DTSTART:20261231T113000Z
-DTEND:20261231T163000Z
+UID:wedding-sooraj-anju@soorajabraham1.github.io
+DTSTAMP:20261126T183904Z
+DTSTART;TZID=Asia/Kolkata:20261231T170000
+DTEND;TZID=Asia/Kolkata:20261231T220000
 SUMMARY:Sooraj & Anju — Wedding
-DESCRIPTION:Ceremony at 5:00 PM\, reception and dinner from 7:00 PM\, ending at 10:00 PM.\n\nLourde Matha Forane Church: https://maps.app.goo.gl/GARKdTe32N6ZDRhA7\nReception: https://maps.app.goo.gl/XQ3QrvJeHeg83gq17
-LOCATION:Lourde Matha Forane Church\, Chemperi
-URL:https://maps.app.goo.gl/GARKdTe32N6ZDRhA7
-BEGIN:VALARM
-TRIGGER:-P1D
-ACTION:DISPLAY
-DESCRIPTION:Sooraj & Anju — Wedding tomorrow
-END:VALARM
+LOCATION:Our Lady of Lourdes Basilica\, Chemperi
+DESCRIPTION:5:00 PM – Wedding ceremony: Our Lady of Lourdes Basilica\, Chemperi (https://maps.app.goo.gl/GARKdTe32N6ZDRhA7)\n7:00 PM – Reception & dinner: Same evening\, following the ceremony at Chemperi Meadows (https://maps.app.goo.gl/XQ3QrvJeHeg83gq17)
+URL:https://soorajabraham1.github.io/sooraj-anju/
 END:VEVENT
 END:VCALENDAR

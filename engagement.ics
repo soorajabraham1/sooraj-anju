@@ -1,21 +1,25 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Sooraj and Anju//Wedding Invitation//EN
+PRODID:-//Sooraj & Anju//Invitation//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Kolkata
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0530
+TZOFFSETTO:+0530
+TZNAME:IST
+END:STANDARD
+END:VTIMEZONE
 BEGIN:VEVENT
-UID:engagement-20261228-soorajanju@invitation
-DTSTAMP:20260812T000000Z
-DTSTART:20261228T060000Z
-DTEND:20261228T083000Z
-SUMMARY:Sooraj & Anju — Engagement
-DESCRIPTION:Engagement ceremony at 11:30 AM\, followed by reception and lunch at the Church Auditorium.\n\nSt. Mary's Church\, Manippara: https://maps.app.goo.gl/T35mMdFq8n9m6hzb8
-LOCATION:St. Mary's Church\, Manippara
-URL:https://maps.app.goo.gl/T35mMdFq8n9m6hzb8
-BEGIN:VALARM
-TRIGGER:-P1D
-ACTION:DISPLAY
-DESCRIPTION:Sooraj & Anju — Engagement tomorrow
-END:VALARM
+UID:engagement-sooraj-anju@soorajabraham1.github.io
+DTSTAMP:20261126T183904Z
+DTSTART;TZID=Asia/Kolkata:20261228T113000
+DTEND;TZID=Asia/Kolkata:20261228T143000
+SUMMARY:Sooraj & Anju — Betrothal
+LOCATION:St. Mary’s Church\, Manippara
+DESCRIPTION:11:30 AM – Betrothal ceremony: St. Mary’s Church\, Manippara (https://maps.app.goo.gl/T35mMdFq8n9m6hzb8)\n12:00 PM – Reception & lunch: Church Auditorium\, following the ceremony (https://maps.app.goo.gl/T35mMdFq8n9m6hzb8)
+URL:https://soorajabraham1.github.io/sooraj-anju/
 END:VEVENT
 END:VCALENDAR

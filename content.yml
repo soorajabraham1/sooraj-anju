@@ -1,0 +1,134 @@
+# All invitation content lives here.
+# After editing, run: python build.py
+
+site_url: "https://soorajabraham1.github.io/sooraj-anju/"
+
+page:
+  title: "Sooraj & Anju — Wedding Invitation"
+  description: "Sooraj Abraham and Anju Sunny invite you to their engagement and wedding."
+  theme_color: "#24352B"
+
+share:
+  site_name: "Sooraj & Anju"
+  title: "Sooraj & Anju are getting married"
+  description: "Betrothal 28 December · Wedding 31 December 2026. Timings and directions inside."
+  twitter_description: "Betrothal 28 December · Wedding 31 December 2026."
+  image: share-card.png
+  image_width: 1200
+  image_height: 630
+  image_alt: "Sooraj Abraham and Anju Sunny — betrothal 28 December, wedding 31 December 2026"
+
+images:
+  hero_wide: img/hero-wide-us.jpg
+  hero_portrait: img/hero-portrait-us.jpg
+  hero_alt: "Sooraj and Anju"
+  leaf: img/leaf.png
+  couple: img/couple.png
+
+hero:
+  kicker: "Together with their families"
+  first_names: ["Sooraj", "Anju"]
+  tagline: "are getting married"
+
+countdown:
+  label: "Counting down to the wedding"
+  to: "2026-12-31T17:00:00+05:30"
+
+headings:
+  invitation: "The Invitation"
+  celebrations: "The Celebrations"
+
+verse:
+  text: "“So they are no longer two, but one. Therefore, what God has joined together, let man not separate.”"
+  cite: "Matthew 19:6"
+
+lead_in: "Together with our families, we request the pleasure of your company at the betrothal and wedding of"
+
+groom:
+  name: "Sooraj Abraham"
+  parentage: "S/o Mrs. Shelcy Abraham & Mr. Abraham Thomas"
+  address: "Kavanadiyil House, Chemperi, Kannur"
+
+bride:
+  name: "Dr. Anju Sunny"
+  parentage: "D/o Mrs. Solly Sunny & Mr. Sunny T. J"
+  address: "Thaiparambil, Manippara P.O., Kannur"
+
+events:
+  - id: engagement
+    title: "Betrothal"
+    date: 2026-12-28
+    time: "11:30 AM"
+    place:
+      - "St. Mary’s Church"
+      - "Manippara"
+    start: "11:30"
+    end: "14:30"
+    stops:
+      - time: "11:30 AM"
+        what: "Betrothal ceremony"
+        where: "St. Mary’s Church, Manippara"
+        map: "https://maps.app.goo.gl/T35mMdFq8n9m6hzb8"
+      - time: "12:00 PM"
+        what: "Reception & lunch"
+        where: "Church Auditorium, following the ceremony"
+        map: "https://maps.app.goo.gl/T35mMdFq8n9m6hzb8"
+
+  - id: wedding
+    title: "Wedding"
+    date: 2026-12-31
+    time: "5:00 PM"
+    place:
+      - "Our Lady of Lourdes Basilica"
+      - "Chemperi"
+    start: "17:00"
+    end: "22:00"
+    stops:
+      - time: "5:00 PM"
+        what: "Wedding ceremony"
+        where: "Our Lady of Lourdes Basilica, Chemperi"
+        map: "https://maps.app.goo.gl/GARKdTe32N6ZDRhA7"
+      - time: "7:00 PM"
+        what: "Reception & dinner"
+        where: "Same evening, following the ceremony at Chemperi Meadows"
+        map: "https://maps.app.goo.gl/XQ3QrvJeHeg83gq17"
+
+sign_off:
+  lead: "With best compliments from"
+  from: "Anju, Delna & Stephin"
+
+calendar:
+  summary_prefix: "Sooraj & Anju — "
+
+invites:
+  - slug: wdg
+    events: [wedding]
+    overrides:
+      page:
+        title: "Sooraj & Anju — Wedding Invitation"
+        description: "Sooraj Abraham and Anju Sunny invite you to their wedding."
+      share:
+        title: "Sooraj & Anju are getting married"
+        description: "Wedding · Thursday, 31 December 2026 · Chemperi. Timings and directions inside."
+        twitter_description: "Wedding · 31 December 2026."
+      countdown:
+        label: "Counting down to the wedding"
+      lead_in: "Together with our families, we request the pleasure of your company at the wedding of"
+
+  - slug: btl
+    events: [engagement]
+    overrides:
+      page:
+        title: "Sooraj & Anju — Betrothal Invitation"
+        description: "Sooraj Abraham and Anju Sunny invite you to their betrothal."
+      share:
+        title: "Sooraj & Anju are getting engaged"
+        description: "Betrothal · Monday, 28 December 2026 · Manippara. Timings and directions inside."
+        twitter_description: "Betrothal · 28 December 2026."
+      hero:
+        kicker: "Together with their families"
+        first_names: ["Sooraj", "Anju"]
+        tagline: "are getting engaged"
+      countdown:
+        label: "Counting down to the betrothal"
+      lead_in: "Together with our families, we request the pleasure of your company at the betrothal of"
