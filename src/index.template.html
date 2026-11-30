@@ -162,6 +162,15 @@
   <p class="footer-dates">{% for e in events %}{{ e.title }} &middot; {{ e.date.strftime('%d.%m.%Y') }}{% if not loop.last %}<span aria-hidden="true"> &nbsp;|&nbsp; </span>{% endif %}{% endfor %}</p>
 </footer>
 
+{% if music is defined and music.file -%}
+<!-- ============================ MUSIC ============================ -->
+<audio id="bg-music" src="{{ base }}{{ music.file }}" preload="none" loop></audio>
+<button class="music-toggle" type="button" aria-controls="bg-music" aria-pressed="false" aria-label="{{ music.label }}" hidden>
+  <svg class="music-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg>
+  <span class="music-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+</button>
+{% endif -%}
+
 <script src="{{ base }}script.js?v={{ v['script.js'] }}" defer></script>
 </body>
 </html>

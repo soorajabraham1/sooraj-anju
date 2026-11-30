@@ -93,6 +93,11 @@ events:
         where: "Same evening, following the ceremony at Chemperi Meadows"
         map: "https://maps.app.goo.gl/XQ3QrvJeHeg83gq17"
 
+# Background music: guests tap the floating button to play / pause. Remove "file" to turn it off.
+music:
+  file: audio/the-quiet-exchange.mp3
+  label: "Play music"
+
 sign_off:
   lead: "With best compliments from"
   from: "Near & Dear Ones"

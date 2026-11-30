@@ -638,6 +638,39 @@ a:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
 }
 
 /* =====================================================================
+   MUSIC BUTTON
+   ===================================================================== */
+.music-toggle {
+  position: fixed; z-index: 50;
+  right: max(16px, env(safe-area-inset-right)); bottom: max(16px, env(safe-area-inset-bottom));
+  width: 48px; height: 48px; border-radius: 50%;
+  display: grid; place-items: center; padding: 0; cursor: pointer;
+  color: var(--ivory); background: rgba(36, 53, 43, .88);
+  border: 1px solid var(--gold-line);
+  box-shadow: 0 6px 20px rgba(20, 30, 24, .25);
+  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+  transition: transform .3s var(--ease), background .3s;
+}
+.music-toggle[hidden] { display: none; }
+.music-toggle:hover { transform: scale(1.06); }
+.music-toggle:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+.music-icon { stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+/* soft pulse until the guest has tried it once */
+.music-toggle:not(.was-played)::after {
+  content: ""; position: absolute; inset: -1px; border-radius: 50%;
+  border: 1px solid var(--gold); animation: music-ping 2.4s var(--ease) infinite;
+}
+@keyframes music-ping { 0% { transform: scale(1); opacity: .8; } 80%, 100% { transform: scale(1.6); opacity: 0; } }
+/* equaliser bars while playing */
+.music-bars { display: none; gap: 3px; align-items: flex-end; height: 16px; }
+.music-bars i { width: 3px; height: 100%; background: currentColor; border-radius: 1px; transform-origin: bottom; animation: music-bar 1s ease-in-out infinite; }
+.music-bars i:nth-child(2) { animation-delay: -.4s; }
+.music-bars i:nth-child(3) { animation-delay: -.7s; }
+@keyframes music-bar { 0%, 100% { transform: scaleY(.3); } 50% { transform: scaleY(1); } }
+.music-toggle[aria-pressed="true"] .music-icon { display: none; }
+.music-toggle[aria-pressed="true"] .music-bars { display: flex; }
+
+/* =====================================================================
    MOTION
    ===================================================================== */
 @keyframes rise      { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
@@ -660,7 +693,7 @@ a:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
 @media print {
   * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   .hero { min-height: 0; height: 100vh; page-break-after: always; }
-  .scroll-cue, .countdown, .btn, .stop-map, .leaf { display: none !important; }
+  .scroll-cue, .countdown, .btn, .music-toggle, .stop-map, .leaf { display: none !important; }
   .event-head { background: none; color: var(--ink); }
   .js .reveal { opacity: 1; transform: none; }
   .event { box-shadow: none; break-inside: avoid; }
