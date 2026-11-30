@@ -111,6 +111,8 @@ invites:
         title: "Sooraj & Anju are getting married"
         description: "Wedding · Thursday, 31 December 2026 · Chemperi. Timings and directions inside."
         twitter_description: "Wedding · 31 December 2026."
+        image: share-card-wdg.png
+        image_alt: "Sooraj Abraham and Anju Sunny — wedding 31 December 2026"
       countdown:
         label: "Counting down to the wedding"
       lead_in: "Together with our families, we request the pleasure of your company at the wedding of"
@@ -125,6 +127,8 @@ invites:
         title: "Sooraj & Anju are getting engaged"
         description: "Betrothal · Monday, 28 December 2026 · Manippara. Timings and directions inside."
         twitter_description: "Betrothal · 28 December 2026."
+        image: share-card-btl.png
+        image_alt: "Sooraj Abraham and Anju Sunny — betrothal 28 December 2026"
       hero:
         kicker: "Together with their families"
         first_names: ["Sooraj", "Anju"]
